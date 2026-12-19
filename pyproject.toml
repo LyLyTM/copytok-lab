@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "copytok-lab"
+version = "0.1.0"
+description = "Toy simulation of token misalignment in substring-constrained decoding"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["copytok_lab"]
